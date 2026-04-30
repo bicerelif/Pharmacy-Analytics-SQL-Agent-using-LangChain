@@ -342,25 +342,6 @@ Possible improvements for future versions:
 - Deploy the app to Streamlit Community Cloud, Render, or Railway
 - Add automated tests for SQL generation and safety validation
 
-## Portfolio Description
-
-You can use this description in your CV or LinkedIn profile:
-
-```text
-Built a GenAI-powered Text-to-SQL analytics assistant using LangChain SQL Agent. Designed a relational pharmacy business database, implemented natural language querying, added SQL safety validation, and developed a Streamlit interface for business analytics.
-```
-
-## Skills Demonstrated
-
-- Generative AI application development
-- LangChain SQL Agent usage
-- Text-to-SQL implementation
-- Prompt engineering
-- SQL and relational database design
-- Streamlit application development
-- Python backend development
-- Data analytics and business intelligence
-- Secure AI application design
 
 ## License
 
